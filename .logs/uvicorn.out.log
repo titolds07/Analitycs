@@ -1,0 +1,16 @@
+INFO:     127.0.0.1:64293 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "OPTIONS /reports/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51509 - "OPTIONS /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59145 - "OPTIONS /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51509 - "GET /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "GET /reports/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51509 - "GET /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "GET /reports/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "OPTIONS /reports/sales/csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57840 - "GET /reports/sales/csv HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "OPTIONS /reports/sales/excel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64608 - "GET /reports/sales/excel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58090 - "GET /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /reports/dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58090 - "GET /reports/audit/recent HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56029 - "GET /reports/dashboard HTTP/1.1" 200 OK
